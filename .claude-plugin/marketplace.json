@@ -1,0 +1,18 @@
+{
+  "name": "anti-sandbagging",
+  "owner": {
+    "name": "Michael Theologitis",
+    "url": "https://github.com/michaeltheologitis"
+  },
+  "metadata": {
+    "description": "Research Integrity Protocol skill to prevent and detect research integrity failures, silent underperformance, and unauthorized changes in ML experiments."
+  },
+  "plugins": [
+    {
+      "name": "anti-sandbagging",
+      "description": "Prevent and detect research integrity failures, silent underperformance, and unauthorized changes in ML experiments.",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}

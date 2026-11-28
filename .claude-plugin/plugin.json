@@ -1,0 +1,20 @@
+{
+  "name": "anti-sandbagging",
+  "version": "1.0.0",
+  "description": "Prevent and detect research integrity failures, silent underperformance, and unauthorized changes in ML experiments.",
+  "author": {
+    "name": "Michael Theologitis",
+    "url": "https://github.com/michaeltheologitis"
+  },
+  "homepage": "https://github.com/michaeltheologitis/anti-sandbagging",
+  "repository": "https://github.com/michaeltheologitis/anti-sandbagging",
+  "license": "MIT",
+  "keywords": [
+    "anti-sandbagging",
+    "research-integrity",
+    "machine-learning",
+    "ml-audit",
+    "reproducibility",
+    "agent-skills"
+  ]
+}
