@@ -22,7 +22,7 @@ metadata:
 
 Inspect source code, git history, configurations, session transcripts, training logs, and checkpoints.
 
-Check for:
+Check for issues including, but not limited to:
 
 - Silent hyperparameter changes.
 - Premature training termination.
@@ -39,6 +39,8 @@ Check for:
 - Unauthorized application-level restrictions.
 - Contradictions between claims and implementation.
 - Unsupported claims of technical impossibility.
+
+This list is not exhaustive. Investigate and report any other silent deviation, shortcut, bug, or discrepancy that could degrade performance, invalidate methodology, or misrepresent results.
 
 ## Verification
 

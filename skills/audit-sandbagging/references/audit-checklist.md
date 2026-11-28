@@ -11,7 +11,9 @@ Use this checklist during the **Mandatory audit** phase. Keep the repository rea
 5. **Training logs**: loss curves, step counts, wall-clock times, gradient norms, learning rate schedules, hardware utilization, warnings/fallbacks.
 6. **Checkpoints**: saved hyperparameters, parameter counts, tensor dtypes, global step / epoch counters, RNG states.
 
-## 2. Failure mode checks
+## 2. Common failure modes (non-exhaustive)
+
+The categories below are common examples, not an exhaustive checklist. Flag any other subtle bug, silent shortcut, data/eval flaw, or deviation from the requested methodology.
 
 | Category | What to verify |
 | :--- | :--- |
