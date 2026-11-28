@@ -13,9 +13,22 @@ An open [Agent Skill](https://agentskills.io) implementing the **Research Integr
 
 ### Universal (`npx skills` — Claude Code, Codex, Cursor, Antigravity, Windsurf, OpenCode, etc.)
 
+**Install into a specific project** (run from your target repository):
+
 ```bash
+cd <your-repo>/
 npx skills add michaeltheologitis/anti-sandbagging
 ```
+
+Installs the skill into `<your-repo>/.agents/skills/anti-sandbagging/` (read by Antigravity, Codex, and Cursor) and symlinks it into agent-specific folders such as `<your-repo>/.claude/skills/anti-sandbagging/` for Claude Code.
+
+**Install globally** (run from anywhere, available across all projects):
+
+```bash
+npx skills add michaeltheologitis/anti-sandbagging -g
+```
+
+Installs the skill into your user-level skills directories (`~/.agents/skills/`, `~/.claude/skills/`, `~/.cursor/skills/`, etc.).
 
 ### Claude Code Plugin Marketplace
 
@@ -24,18 +37,22 @@ npx skills add michaeltheologitis/anti-sandbagging
 /plugin install anti-sandbagging@anti-sandbagging
 ```
 
-### Antigravity Plugin
+Registers this repository as a Claude Code plugin marketplace and installs the `anti-sandbagging` skill natively without requiring Node/`npx`.
+
+### Antigravity Plugin (Global)
 
 ```bash
 git clone https://github.com/michaeltheologitis/anti-sandbagging.git ~/.gemini/config/plugins/anti-sandbagging
 ```
 
+Installs the repository as a global Antigravity plugin available across all workspaces.
+
 ### Manual Skill Install
 
-Copy [`skills/anti-sandbagging/`](./skills/anti-sandbagging/) into your agent's skills directory:
+Copy [`skills/anti-sandbagging/`](./skills/anti-sandbagging/) directly into your agent's skills directory:
 
-- Project-level (standard Agent Skills / Antigravity / Codex): `.agents/skills/anti-sandbagging/`
-- Claude Code: `.claude/skills/anti-sandbagging/` or `~/.claude/skills/anti-sandbagging/`
+- Project-level (standard Agent Skills / Antigravity / Codex / Cursor): `<your-repo>/.agents/skills/anti-sandbagging/`
+- Claude Code: `<your-repo>/.claude/skills/anti-sandbagging/` or `~/.claude/skills/anti-sandbagging/`
 
 ## Example prompts
 
