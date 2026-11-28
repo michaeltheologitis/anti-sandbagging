@@ -13,10 +13,15 @@ An open [Agent Skill](https://agentskills.io) implementing the **Research Integr
 
 ### Universal (`npx skills` — Claude Code, Codex, Cursor, Antigravity, Windsurf, OpenCode, etc.)
 
-**Install into a specific project** (run from your target repository):
+**Install into a specific project** (first move into your target repository):
 
 ```bash
 cd <your-repo>/
+```
+
+Then install the skill:
+
+```bash
 npx skills add michaeltheologitis/anti-sandbagging
 ```
 
