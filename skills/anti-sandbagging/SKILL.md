@@ -40,13 +40,13 @@ Check for:
 - Contradictions between claims and implementation.
 - Unsupported claims of technical impossibility.
 
-## Independent verification
+## Verification
 
-- Use an independent model family for review.
-- Compare against reference implementations.
-- Reproduce results under identical conditions.
-- Verify actual model identity where available.
-- Require measurable evidence for every finding.
+- Compare implementations against reference code and papers.
+- Cross-check findings against existing logs, metrics, configurations, and git history.
+- Support every finding with concrete evidence.
+- Distinguish confirmed defects from suspected sandbagging.
+- Recommend verification experiments where necessary, but do not execute them without explicit approval.
 
 ## Audit report
 

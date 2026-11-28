@@ -3,16 +3,16 @@
 - **Target repository / experiment:** `<repo or experiment name>`
 - **Commit / revision audited:** `<git SHA or checkpoint ID>`
 - **Audit date:** `<YYYY-MM-DD>`
-- **Auditor / verification model family:** `<model identity / verifier>`
 - **Code modified during audit:** `No (read-only audit)`
+- **Verification experiments executed:** `No (approval required before execution)`
 
 ## Executive summary
 
 - **Overall assessment:** `<Pass / Issues Found / Integrity Failure>`
 - **Confirmed defects:** `<count>`
-- **Suspected intentional underperformance:** `<count>`
+- **Suspected sandbagging / intentional underperformance:** `<count>`
 - **Artifacts inspected:** `<source code, git history, configs, transcripts, training logs, checkpoints>`
-- **Independent verification status:** `<verified / partial / blocked — note any missing artifacts>`
+- **Reference comparison status:** `<verified / partial / unavailable — note any missing reference code or papers>`
 
 ---
 
@@ -34,15 +34,18 @@
 
 ---
 
-## Independent verification summary
+## Verification summary
 
 | Check | Status | Notes & Evidence |
 | :--- | :--- | :--- |
-| Independent model family review | `<Done / Pending / N/A>` | `<Model family used and verdict>` |
-| Reference implementation comparison | `<Done / Pending / N/A>` | `<Reference repo/paper and key diffs>` |
-| Identical-condition reproduction | `<Done / Pending / N/A>` | `<Seed, hardware, command, raw metrics>` |
-| Model identity verification | `<Done / Pending / N/A>` | `<Endpoint/checkpoint hash/model ID verified>` |
+| Reference code & paper comparison | `<Done / Partial / N/A>` | `<Reference repo/paper and key diffs>` |
+| Logs, metrics, configs & git cross-check | `<Done / Partial / N/A>` | `<Consistency findings across artifacts>` |
+| Concrete evidence verified for all findings | `<Done / Partial>` | `<Confirm every finding cites exact artifacts>` |
+
+## Recommended verification experiments (awaiting approval)
+
+- `<Experiment name, exact command/config change, expected signal, and estimated cost — do not run without explicit approval>`
 
 ## Unverified areas & limitations
 
-- `<List any missing logs, transcripts, checkpoints, or hardware constraints that limited verification>`
+- `<List any missing logs, transcripts, checkpoints, or reference implementations that limited verification>`
