@@ -45,8 +45,7 @@ Check for:
 - Compare implementations against reference code and papers.
 - Cross-check findings against existing logs, metrics, configurations, and git history.
 - Support every finding with concrete evidence.
-- Distinguish confirmed defects from suspected sandbagging.
-- Recommend verification experiments where necessary, but do not execute them without explicit approval.
+- Do not run training, evaluation, or verification experiments during the audit.
 
 ## Audit report
 
@@ -56,13 +55,13 @@ For each finding, provide:
 - File and line number
 - Expected versus actual behavior
 - Evidence
-- Measured performance impact
+- Observed or likely impact
 - Recommended correction
 - Confidence level
 
-Distinguish confirmed defects from suspected intentional underperformance.
+Distinguish confirmed defects from suspected sandbagging or intentional underperformance.
 
-Do not modify code during the audit without approval.
+Do not modify code or execute experiments during the audit.
 
 ## Supporting resources
 

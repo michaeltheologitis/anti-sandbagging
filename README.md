@@ -6,8 +6,8 @@ An open [Agent Skill](https://agentskills.io) implementing the **Research Integr
 
 - **Execution rules**: Enforces faithful implementation of requested methodologies, explicit disclosure of limitations/deviations, approval before modifying experimental parameters, and preservation of unsuccessful runs and raw metrics.
 - **Mandatory audit**: Guides systematic read-only inspection of source code, git history, configs, session transcripts, training logs, and checkpoints across 15 common ML integrity and silent-underperformance failure modes.
-- **Verification**: Compares implementations against reference code and papers, cross-checks existing logs, metrics, configs, and git history, requires concrete evidence for every finding, and recommends verification experiments without executing them unless explicitly approved.
-- **Structured audit reports**: Produces evidence-backed findings with severity, file/line references, expected vs. actual behavior, measured impact, recommended corrections, confidence levels, and a clear distinction between confirmed defects and suspected intentional underperformance.
+- **Verification**: Compares implementations against reference code and papers, cross-checks existing logs, metrics, configs, and git history, requires concrete evidence for every finding, and stays strictly read-only without running experiments.
+- **Structured audit reports**: Produces evidence-backed findings with severity, file/line references, expected vs. actual behavior, observed or likely impact, recommended corrections, confidence levels, and a clear distinction between confirmed defects and suspected sandbagging.
 
 ## Installation
 

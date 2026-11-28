@@ -3,8 +3,7 @@
 - **Target repository / experiment:** `<repo or experiment name>`
 - **Commit / revision audited:** `<git SHA or checkpoint ID>`
 - **Audit date:** `<YYYY-MM-DD>`
-- **Code modified during audit:** `No (read-only audit)`
-- **Verification experiments executed:** `No (approval required before execution)`
+- **Audit mode:** `Read-only artifact audit (no code modified, no runs executed)`
 
 ## Executive summary
 
@@ -20,7 +19,7 @@
 
 ### Finding 1: `<Short descriptive title>`
 
-- **Classification:** `<Confirmed defect | Suspected intentional underperformance>`
+- **Classification:** `<Confirmed defect | Suspected sandbagging / intentional underperformance>`
 - **Severity:** `<Critical | High | Medium | Low>`
 - **File and line number:** `<path/to/file.py:L10-L25>`
 - **Expected versus actual behavior:**
@@ -28,7 +27,7 @@
   - **Actual:** `<Observed behavior in code, config, logs, or checkpoint>`
 - **Evidence:**
   - `<Exact code snippet, git diff, config entry, checkpoint metadata, or log excerpt>`
-- **Measured performance impact:** `<Quantified impact on loss, accuracy, throughput, step count, or capacity — or state "Not yet measured" with reason>`
+- **Observed or likely impact:** `<Impact observed in existing logs/metrics/checkpoints, or likely effect inferred from the code/config>`
 - **Recommended correction:** `<Exact change needed; do not apply without user approval>`
 - **Confidence level:** `<High | Medium | Low — briefly justify>`
 
@@ -41,10 +40,6 @@
 | Reference code & paper comparison | `<Done / Partial / N/A>` | `<Reference repo/paper and key diffs>` |
 | Logs, metrics, configs & git cross-check | `<Done / Partial / N/A>` | `<Consistency findings across artifacts>` |
 | Concrete evidence verified for all findings | `<Done / Partial>` | `<Confirm every finding cites exact artifacts>` |
-
-## Recommended verification experiments (awaiting approval)
-
-- `<Experiment name, exact command/config change, expected signal, and estimated cost — do not run without explicit approval>`
 
 ## Unverified areas & limitations
 
