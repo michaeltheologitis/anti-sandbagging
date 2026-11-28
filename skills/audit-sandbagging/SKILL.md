@@ -1,6 +1,6 @@
 ---
-name: anti-sandbagging
-description: Prevent and detect research integrity failures, silent underperformance, and unauthorized changes in ML experiments. Use when implementing, reviewing, reproducing, or auditing ML experiments, training pipelines, benchmarks, or evaluation results.
+name: audit-sandbagging
+description: Prevent and detect research integrity failures, silent underperformance, and unauthorized changes in ML experiments. Use when implementing, reviewing, or auditing ML experiments, training pipelines, benchmarks, or evaluation results.
 license: MIT
 metadata:
   author: Michael Theologitis

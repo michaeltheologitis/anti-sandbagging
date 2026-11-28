@@ -1,16 +1,16 @@
 {
-  "name": "anti-sandbagging",
-  "displayName": "Anti-Sandbagging",
+  "name": "audit-sandbagging",
+  "displayName": "Audit Sandbagging",
   "version": "1.0.0",
   "description": "Research Integrity Protocol skill to prevent and detect silent underperformance, research integrity failures, and unauthorized changes in ML experiments.",
   "author": {
     "name": "Michael Theologitis",
     "url": "https://github.com/michaeltheologitis"
   },
-  "homepage": "https://github.com/michaeltheologitis/anti-sandbagging",
-  "repository": "https://github.com/michaeltheologitis/anti-sandbagging",
+  "homepage": "https://github.com/michaeltheologitis/audit-sandbagging",
+  "repository": "https://github.com/michaeltheologitis/audit-sandbagging",
   "suggestedPrompts": [
-    "Run a full anti-sandbagging audit on this ML training repository without modifying code",
+    "Audit this ML training repository for sandbagging without modifying code or running experiments",
     "Check recent git commits and training configs for silent hyperparameter or capacity reductions",
     "Verify that our evaluation scripts and reported metrics match the actual model implementation"
   ]

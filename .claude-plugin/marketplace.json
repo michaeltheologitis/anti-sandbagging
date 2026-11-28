@@ -1,5 +1,5 @@
 {
-  "name": "anti-sandbagging",
+  "name": "audit-sandbagging",
   "owner": {
     "name": "Michael Theologitis",
     "url": "https://github.com/michaeltheologitis"
@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "anti-sandbagging",
+      "name": "audit-sandbagging",
       "description": "Prevent and detect research integrity failures, silent underperformance, and unauthorized changes in ML experiments.",
       "version": "1.0.0",
       "source": "./"
